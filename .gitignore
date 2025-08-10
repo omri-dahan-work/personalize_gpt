@@ -1,0 +1,32 @@
+# Virtual environment
+.venv/
+venv/
+.env
+.env.local
+
+# Compiled files
+__pycache__/
+*.py[cod]
+
+# Logs and databases
+*.log
+*.sqlite
+
+# IDE and editor configs
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+
+# Python
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Node
+node_modules/
